@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:layout_marginBottom="4dp"
+    app:cardCornerRadius="16dp"
+    app:cardUseCompatPadding="true"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <!-- Check -->
+        <CheckBox
+            android:id="@+id/cbDone"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:buttonTint="#4F46E5"/>
+
+        <!-- Kolom teks -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Judul tugas"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#111827"/>
+
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Deskripsi tugas"
+                android:textSize="14sp"
+                android:textColor="#6B7280"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/tvDeadlineChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="8/12/2025"
+                android:textSize="12sp"
+                android:textColor="#4F46E5"
+                android:background="@drawable/bg_deadline_chip"/>
+        </LinearLayout>
+
+        <!-- Tombol hapus -->
+        <ImageView
+            android:id="@+id/imgDelete"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="8dp"
+            android:src="@android:drawable/ic_menu_delete"
+            android:tint="#EF4444"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
